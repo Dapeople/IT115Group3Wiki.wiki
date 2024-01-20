@@ -4,5 +4,3 @@ This page should eventually include a link to the table of contents and a descri
 
 
 [Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)
-
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
