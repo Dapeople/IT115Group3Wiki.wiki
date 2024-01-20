@@ -6,6 +6,10 @@ This would likely be a basic description of the degree or type of training.
 
 Possibly included in this section could be how long it takes to get the degree/training, because that section on it's own might not be long enough to warrant having a section of it's own.
 
+## What careers are you able to pursue after getting this kind of degree?
+
+## What is the average(Mean/median?) payscale for this kind of degree?
+
 ## Reasons to pursue this type of degree/training
 General positives
 - Probably done as a list
