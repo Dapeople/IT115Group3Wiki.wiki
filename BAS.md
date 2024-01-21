@@ -2,9 +2,9 @@
 This page dives into the Bachelor of Applied Science degree.
 
 ## What exactly is a BAS degree?
-Bachelor of Applied Science degrees are designed to provide comprehensive and up-to-date knowledge in a students' field of study. They focus on providing hands-on experiences and incorporating job-related skills into the classroom. They are typically viewed as career-training degrees and designed to build onto [A.A.S.](https://github.com/Dapeople/IT115Group3Wiki/wiki/AAS) degrees. These degrees go further into depth than a traditional B.S. degree. However, student with a B.A.S degree are able to transfer to another college in order to pursue a baccalaureate degree, should they decide. 
+Bachelor of Applied Science degrees are designed to provide comprehensive and up-to-date knowledge in a students' field of study. They focus on providing hands-on experiences and incorporating job-related skills into the classroom. They are typically viewed as career-training degrees and designed to build onto [A.A.S.](https://github.com/Dapeople/IT115Group3Wiki/wiki/AAS) degrees. These degrees go further into depth into a specific field of study than a traditional B.S. or B.A. degree. 
 
-Because B.A.S. degrees are so concentration focused, fewer schools offer these. B.A.S degrees require 120 credits to complete. Unlike a typical B.S. degree which may take 4-5 years to complete, a B.A.S. degree may be shorter depending on how many transfer credits a student has already completed.
+Because B.A.S. degrees are so concentration focused, not all colleges and Universities offer these. B.A.S degrees require 120 credits to complete. Unlike a typical B.S. degree which may take 4-5 years to complete, a B.A.S. degree may be shorter depending on how many transfer credits a student has already completed. Student with a B.A.S degree are able to transfer to another college in order to pursue a baccalaureate degree, should they decide. 
 
 ## What careers are you able to pursue after getting a BAS degree?
 A student pursuing a BAS degree will take the majority of their classes in the applied sciences. Below are a few examples of concentrations a student can pick from: 
