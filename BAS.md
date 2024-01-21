@@ -12,17 +12,18 @@ Because B.A.S. degrees are so concentration focused, fewer schools offer these. 
 
 ## Reasons to pursue this type of degree/training
 General positives
-- Probably done as a list
-- Like this
-- Some positives might require more writing
-- And because of that they might not look good in a list
+1. <strong>Flexibility</strong>
+   - Students who are not drawn to one major can earn a bachelor's degree while learning career-training material
+   - Students can transfer to another college should they decide to pursue a B.S. degree 
+2. <strong>Career-Ready</strong>
+   - This degree teaches students comprehensive and up-to-date material so that students are ready for the workplace upon completion of the degree
 
 ## Reasons to avoid this type of degree/training
 General negatives
-1. Fewer schools offer B.A.S degrees  
-   - specific schools/programs may be harder to get into 
-2. Potentially fewer options for advancement  
-   - because B.A.S degrees are so focused, some master's programs may not accept them
+1. <strong>Competition</strong>
+   - Fewer schools offer B.A.S degrees so specific schools/programs may be harder to get into 
+2. <strong>Potentially fewer options for advancement</strong>
+   - Because B.A.S degrees are so focused, some master's programs may not accept them
 
 
 > [!NOTE]
