@@ -1,14 +1,29 @@
 # B.A.S. Bachelor of Applied Science
-This page dives into the BAS degree
+This page dives into the Bachelor of Applied Science degree.
 
 ## What exactly is a BAS degree?
 Bachelor of Applied Science degrees are designed to provide comprehensive and up-to-date knowledge in a students' field of study. They focus on providing hands-on experiences and incorporating job-related skills into the classroom. They are typically viewed as career-training degrees and designed to build onto [A.A.S.](https://github.com/Dapeople/IT115Group3Wiki/wiki/AAS) degrees. These degrees go further into depth than a traditional B.S. degree. However, student with a B.A.S degree are able to transfer to another college in order to pursue a baccalaureate degree, should they decide. 
 
-Because B.A.S. degrees are so concentration focused, fewer schools offer these. B.A.S degrees require 120 credits to complete. Unlike a typical B.S. degree which will take 4-5 years to complete, a B.A.S. degree may be shorter depending on how many transfer credits a student has. As mentioned, B.A.S degrees are designed to build onto A.A.S. degree, most students already have some credits completed. 
+Because B.A.S. degrees are so concentration focused, fewer schools offer these. B.A.S degrees require 120 credits to complete. Unlike a typical B.S. degree which may take 4-5 years to complete, a B.A.S. degree may be shorter depending on how many transfer credits a student has already completed.
 
 ## What careers are you able to pursue after getting a BAS degree?
+A student pursuing a BAS degree will take the majority of their classes in the applied sciences. Below are a few examples of concentrations a student can pick from: 
+- Applied Physics
+- Applied Math
+- Engineering - General
+- Biological Engineering
+- Chemical Engineering
+- Civil Engineering
+- Computer Science
+- Electrical Engineering
+- Mechanical engineering
+- Mining Engineering
+- Public Health
+- Social Sciences
+- Software Engineering
 
 ## What is the average(Mean/median?) payscale for a BAS degree?
+A student holding a BAS degree will make more than holding a AAS degree though less than a BS degree. Payscale will range depending on field of study chosen and geographical location. 
 
 ## Reasons to pursue this type of degree/training
 General positives
@@ -23,7 +38,7 @@ General negatives
 1. <strong>Competition</strong>
    - Fewer schools offer B.A.S degrees so specific schools/programs may be harder to get into 
 2. <strong>Potentially fewer options for advancement</strong>
-   - Because B.A.S degrees are so focused, some master's programs may not accept them
+   - BAS degrees do not always meet the requirements for master's programs should a student wish to pursue advanced education
 
 
 > [!NOTE]
