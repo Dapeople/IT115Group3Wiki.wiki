@@ -1,10 +1,10 @@
-# Name of article/degree goes here
-This page is an example template. One that we could possibly use so that all of our pages have a similar style. This is where the summary of the article would go, possibly.
+# Degree focus: BAS 
+This page dives into the BAS degree
 
 ## What exactly is a BAS degree?
-Bachelor of Applied Science. 
-This would likely be a basic description of the degree or type of training.
+Bachelor of Applied Science degrees are designed to provide comprehensive and up-to-date knowledge in your field of study. They focus on providing hands-on experiences and incorporating job-related skills into the classroom. They are typically viewed as career-training degrees and designed to add onto [A.A.S.]( degrees. 
 
+A bachelor of applied science in programming is designed to provide comprehensive and up-to-date knowledge into computer programming. 
 Possibly included in this section could be how long it takes to get the degree/training, because that section on it's own might not be long enough to warrant having a section of it's own.
 
 ## What careers are you able to pursue after getting a BAS degree?
