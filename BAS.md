@@ -19,11 +19,11 @@ General positives
 
 ## Reasons to avoid this type of degree/training
 General negatives
-1. Possibly done in a list like this instead
-2. Perhaps the list items at the top are more important?
-    - You can also nest list items
-        - Like this
-        - If you want to
+1. Fewer schools offer B.A.S degrees  
+   - specific schools/programs may be harder to get into 
+2. Potentially fewer options for advancement  
+   - because B.A.S degrees are so focused, some master's programs may not accept them
+
 
 > [!NOTE]
 > You can find how to do more of these at https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
