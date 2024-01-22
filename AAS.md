@@ -25,6 +25,6 @@ General negatives
 2. **Specialized Focus:** While beneficial for specific careers, the specialized focus of AAS degrees may limit opportunities for career changes later on.
 3. **Potential for Lower Earning Ceiling:** Some professions may have a lower earning potential compared to careers requiring a bachelor's or higher degree.
 
-**Summary**
+## Summary
 The Associate of Applied Science degree offers a practical and focused two-year education, preparing graduates for immediate entry into the workforce. With a variety of program options available at community colleges, technical schools, and online platforms, AAS degrees provide a quick pathway to fulfilling careers in fields such as healthcare, technology, and law. While offering competitive pay and hands-on learning experiences, prospective students should consider factors such as limited transferability and potential earning ceilings when deciding if an AAS degree aligns with their long-term goals.
 Individuals may consider other educational paths such as Bachelor of Applied Science (BAS), Bachelor of Arts and Computer Science (BACS), certificate programs, bootcamps, and self-taught learning when exploring educational options.
