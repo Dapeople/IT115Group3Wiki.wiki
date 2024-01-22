@@ -1,5 +1,4 @@
 # Associate of Applied Science (AAS) Degree
-This page is an example template. One that we could possibly use so that all of our pages have a similar style. This is where the summary of the article would go, possibly.
 
 ## What exactly is a Associate of Applied Science Degree?
 An Associate of Applied Science (AAS) degree is a two-year undergraduate program that provides practical and hands-on education in a specific field of study. Unlike traditional associate degrees that may have a broader focus, the AAS degree is designed to prepare students for immediate entry into the workforce.
