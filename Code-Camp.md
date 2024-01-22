@@ -1,4 +1,4 @@
-Coding Camp Certificates:
+1. * **Coding Camp Certificates:**
   Advantages:
 1.Rapid Skill Acquisition: The immersive nature of coding boot camps allows participants to quickly gain practical coding skills, making them well-suited for individuals looking to enter the workforce promptly.
 Real-world Simulations: The intensity of boot camps often involves real-world project simulations, providing hands-on experience that can enhance job readiness.
