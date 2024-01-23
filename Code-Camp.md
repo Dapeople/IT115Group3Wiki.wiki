@@ -2,9 +2,10 @@
 
                                                    Coding Camp
 
-What is coding Comp:
+What is coding Comp: A coding competition is an event where participants compete to solve algorithmic problems using programming skills within a set time, showcasing their problem-solving abilities and coding proficiency.
 
-  Advantages coding camp:
+               Advantages coding camp:
+
 1.Rapid Skill Acquisition: The immersive nature of coding boot camps allows participants to quickly gain practical coding skills, making them well-suited for individuals looking to enter the workforce promptly.
 
 2. Real-world Simulations: The intensity of boot camps often involves real-world project simulations, providing hands-on experience that can enhance job readiness.
