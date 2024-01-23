@@ -29,19 +29,22 @@ While payscale will range depending on field of study and geographical location,
 
 ## Reasons to pursue this type of degree/training
 General positives
-1. <strong>Flexibility</strong>
+1. **Flexibility**
    - Students who are not drawn to one major can earn a bachelor's degree while learning career-training material
    - Students can transfer to another college should they decide to pursue a B.S. degree 
-2. <strong>Career-Ready</strong>
+2. **Career-Ready**
    - This degree teaches students comprehensive and up-to-date material so that students are ready for the workplace upon completion of the degree
 
 ## Reasons to avoid this type of degree/training
 General negatives
-1. <strong>Competition</strong>
+1. **Competition**
    - Fewer schools offer B.A.S degrees so specific schools/programs may be harder to get into 
-2. <strong>Potentially fewer options for advancement</strong>
+2. **Potentially limited upward advancement**
    - BAS degrees do not always meet the requirements for master's programs should a student wish to pursue advanced education
 
+### Navigation
+[Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
+Explore a [BACS degree]()
 
 > [!NOTE]
 > You can find how to do more of these at https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
