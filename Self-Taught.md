@@ -33,4 +33,6 @@ Potential Gaps in Knowledge:
 
 Inconsistent Learning Resources: Depending on the chosen online tutorials, there may be variations in the quality and coverage of content, leading to potential gaps in understanding foundational computer science principles.
 
+In conclusion, while self-teaching through online tutorials offers flexibility and cost-effectiveness, it requires a high degree of self-discipline and motivation.
+
 
