@@ -23,7 +23,9 @@ A student pursuing a BAS degree will take the majority of their classes in the a
 - Software Engineering
 
 ## What is the average(Mean/median?) payscale for a BAS degree?
-A student holding a BAS degree will make more than holding a AAS degree though less than a BS degree. Payscale will range depending on field of study chosen and geographical location. 
+The national average hourly rate for a Bachelor of Applied Science is $36/hr or $74,880 annually.  
+While payscale will range depending on field of study and geographical location, in general a student holding a BAS degree will make a higher annual salary than one holding a AAS degree, though less than a BS degree. 
+
 
 ## Reasons to pursue this type of degree/training
 General positives
