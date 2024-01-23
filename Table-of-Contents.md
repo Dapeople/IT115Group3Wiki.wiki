@@ -1,7 +1,7 @@
-This will be table of contents
-BACS - Carl
-BAS - Kelsey
-AAS - Livan
-Certificate - Livan
-Code Camp - Melkam
-Self-Taught - Melkam
+# Table of Contents
+1. BACS - Carl
+2. [Bachelor of Applied Science](https://github.com/Dapeople/IT115Group3Wiki/wiki/BAS) - By Kelsey Fairbanks
+3. AAS - Livan
+4. Certificate - Livan
+5. Code Camp - Melkam
+6. Self-Taught - Melkam
