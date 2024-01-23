@@ -1,4 +1,6 @@
-                                              Coding Camp 
+                                           
+
+                                                   Coding Camp
 
 What is coding Comp:
 
@@ -20,7 +22,7 @@ Industry Connections: coding camps frequently organize networking events, worksh
 A. Financial Barrier: The cost of coding boot camps can be a significant drawback, as it may be challenging for some individuals to afford, potentially limiting access to those with financial constraints.
 
 B. Return on Investment Concerns: Learners may question the return on investment, especially if the cost is high and the employment outcomes are uncertain.
-3. Limited Depth: Surface-level Understanding: Due to the short duration of boot camps, there may be limited time to delve deeply into complex computer science concepts, resulting in a more superficial understanding.
+3. Limited Depth: Surface-level Understanding: Due to the short duration of coding camps, there may be limited time to delve deeply into complex computer science concepts, resulting in a more superficial understanding.
 
 C. Specialization Over Generalization: The focus on specific coding skills may lead to specialization at the expense of a broader, more general understanding of computer science.
 
