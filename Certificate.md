@@ -31,7 +31,7 @@ The average pay scale for individuals with an Undergraduate Certificate varies d
 * CodeCamp and Self-Taught: Informal education paths that may lack the formal recognition of a certificate or degree program but offer flexibility and practical skills.
 * AAS (Associate of Applied Science): A two-year degree that provides a foundational education, potentially offering a middle ground between a certificate and a full bachelor's degree.
 
-# Summary
+## Summary
 
 An Undergraduate Certificate serves as a valuable option for individuals seeking targeted skills and knowledge within a specific domain. Prospective students are encouraged to explore program details at their chosen institution for a more tailored understanding and carefully weigh the positives and negatives before making a decision.
 
