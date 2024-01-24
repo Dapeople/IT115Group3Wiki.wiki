@@ -1,4 +1,5 @@
 # Certificate
+A Certificate serves as a valuable option for individuals seeking targeted skills and knowledge within a specific domain. Prospective students are encouraged to explore program details at their chosen institution for a more tailored understanding and carefully weigh the positives and negatives before making a decision.
 
 ## What exactly is a certificate?
 A Certificate is a focused academic program designed to provide students with specialized skills and knowledge in a particular field. This certificate is typically offered at the undergraduate level and offers a condensed curriculum compared to traditional degree programs.
@@ -31,9 +32,6 @@ The average pay scale for individuals with an Undergraduate Certificate varies d
 * CodeCamp and Self-Taught: Informal education paths that may lack the formal recognition of a certificate or degree program but offer flexibility and practical skills.
 * AAS (Associate of Applied Science): A two-year degree that provides a foundational education, potentially offering a middle ground between a certificate and a full bachelor's degree.
 
-## Summary
-
-An Undergraduate Certificate serves as a valuable option for individuals seeking targeted skills and knowledge within a specific domain. Prospective students are encouraged to explore program details at their chosen institution for a more tailored understanding and carefully weigh the positives and negatives before making a decision.
 
 > [!NOTE]
 > You can find how to do more of these at https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
