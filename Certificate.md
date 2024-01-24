@@ -3,13 +3,13 @@ A Certificate serves as a valuable option for individuals seeking targeted skill
 
 ## What exactly is a certificate?
 A Certificate is a focused academic program designed to provide students with specialized skills and knowledge in a particular field. This certificate is typically offered at the undergraduate level and offers a condensed curriculum compared to traditional degree programs.
-The duration varies but is generally shorter than traditional degree programs. Students can complete the certificate in a relatively brief period, often within one academic year. This provides a quicker pathway to gaining specialized skills compared to pursuing a full degree. Contrasting with the more extended timeframe required for a BACS (Bachelor of Applied Computer Science) or BAS (Bachelor of Applied Science).
+The duration varies but is generally shorter than traditional degree programs. Students can complete the certificate in a relatively brief period, often within one academic year. This provides a quicker pathway to gaining specialized skills compared to pursuing a full degree. Contrasting with the more extended timeframe required for a [BACS](https://github.com/Dapeople/IT115Group3Wiki/wiki/BACS) (Bachelor of Applied Computer Science) or [BAS](https://github.com/Dapeople/IT115Group3Wiki/wiki/BAS) (Bachelor of Applied Science).
 
 ## What careers are you able to pursue after getting this kind of degree?
 People having completed a Certificate can pursue various entry-level positions and roles that require specific expertise in the chosen field. Common career paths depend on the certificate's focus and may include roles such as project coordinator, administrative assistant, or customer service representative.
  
 ## What is the average(Mean/median?) payscale for this kind of degree?
-The average pay scale for individuals with an Undergraduate Certificate varies depending on the field of study and specific job roles. Graduates can expect competitive compensation within their chosen industry. It's advisable to research the specific pay scale in the targeted industry.
+The average pay scale for individuals with a Certificate varies depending on the field of study and specific job roles. Graduates can expect competitive compensation within their chosen industry. It's advisable to research the specific pay scale in the targeted industry.
 
 ## Reasons to pursue this type of degree/training
 * Specialized Knowledge: The certificate offers in-depth knowledge in a particular subject area.
@@ -29,8 +29,8 @@ The average pay scale for individuals with an Undergraduate Certificate varies d
 
 * BACS (Bachelor of Applied Computer Science): A full degree program offering a comprehensive education in applied computer science with a longer duration.
 * BAS (Bachelor of Applied Science): A broader applied science degree that typically requires more time for completion.
-* CodeCamp and Self-Taught: Informal education paths that may lack the formal recognition of a certificate or degree program but offer flexibility and practical skills.
-* AAS (Associate of Applied Science): A two-year degree that provides a foundational education, potentially offering a middle ground between a certificate and a full bachelor's degree.
+* [Code=Camp](https://github.com/Dapeople/IT115Group3Wiki/wiki/Code=Camp) and [Self-Taught](https://github.com/Dapeople/IT115Group3Wiki/wiki/Self-Taught): Informal education paths that may lack the formal recognition of a certificate or degree program but offer flexibility and practical skills.
+* [AAS](https://github.com/Dapeople/IT115Group3Wiki/wiki/AAS) (Associate of Applied Science): A two-year degree that provides a foundational education, potentially offering a middle ground between a certificate and a full bachelor's degree.
 
 
 > [!NOTE]
