@@ -26,3 +26,6 @@ General negatives
 1. **Limited Transferability:** AAS credits may not always transfer easily to four-year institutions, limiting options for further education.
 2. **Specialized Focus:** While beneficial for specific careers, the specialized focus of AAS degrees may limit opportunities for career changes later on.
 3. **Potential for Lower Earning Ceiling:** Some professions may have a lower earning potential compared to careers requiring a bachelor's or higher degree.
+
+> [!NOTE]
+> You can find how to do more of these at https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
