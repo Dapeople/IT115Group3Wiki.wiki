@@ -1,51 +1,46 @@
-                                       <h1> Self-Teaching Methods</h1>
 
-                                               <h2> Advantages self coding</h2>
-<h3>1. Flexibility:</h3>
+<h2>Self Taught </h2>
+<h2> Self Taught Coding </h2>
+Learning programming on your own, outside of a traditional classroom setting, entails self-taught learning.
+ 
 
-Customized Learning Schedule: Self-teaching allows individuals to create a personalized
- learning schedule, accommodating other commitments such as work or family responsibilities.
-
-<h3>2. Balancing Priorities:</h3> The flexibility of learning at one's own pace can be particularly 
-advantageous for those who need to balance learning with other life’s demands.
-
-<h3>Affordability:</h3> Online tutorials are often more affordable or even free, 
-making them an accessible option for individuals with financial constraints or those seeking a cost-effective learning path.
-
- <h3>4. No Additional Expenses: </h3>Learners can avoid additional costs associated with
- formal education, such as tuition fees, accommodation, and commuting expenses.
-<h3>5. Learn at Your Own Pace:</h3> Learner have anywhere to learn.
-
-<h3> 6. Deep Understanding: </h3>Self-learners have the flexibility to spend more 
-time on challenging concepts, fostering a deeper understanding of the material.
-
-<h3>7.Rapid Progression:</h3>Individuals who grasp concepts quickly can move through familiar
- topics at an accelerated pace, maximizing efficiency.
-
-                        <h2> Disadvantages Of Self coding Taught </h2>
+<h2>What exactly is a self taught?</h2>
 
 
-<h3> 1. Lack of Structure:</h3>
+Self-taught coding involves independently learning programming languages and related skills without formal classroom instruction. Individuals on this learning path utilize online resources, such as tutorials, documentation, and coding platforms, to acquire knowledge and proficiency in coding. This approach is characterized by a personalized learning journey where individuals choose specific programming languages and technologies based on their interests and career goals. Self-taught programmers often engage in practical projects and coding challenges, building a portfolio that showcases their skills to potential employers. The self-directed nature of this learning style allows for flexibility and autonomy, enabling individuals to progress at their own pace and tailor their learning experience to their specific needs.
 
-<h3> 2. Difficulty in Prioritization: </h3>Without a structured curriculum, learners may find it challenging 
-to prioritize what to study next, potentially leading to gaps in knowledge or overlooking foundational concepts.
-Potential Overemphasis on Familiar Topics: Learners might unintentionally focus more on familiar areas, neglecting 
-critical but less familiar concepts.
+What careers are you able to pursue after getting this kind of self taught?
 
+<ul>
+  <li>Web Developer</li>
+  <li>Software Developer/Engineer</li>
+  <li>Mobile App Developer</li>
+  <li>Data Analyst</li>
+  <li>Freelancer/Contractor</li>
+  <li>IT Support Specialist</li>
+  <li>Quality Assurance (QA) Tester</li>
+</ul>
 
-<h3>3. Limited Peer Interaction:</h3> Learning on your own may result in a lack of interaction with peers or mentors, depriving 
-
-individuals of collaborative learning experiences and valuable feedback.
-Missed Networking Opportunities: Unlike boot camps, self-teaching may not provide organized networking events, 
-potentially limiting connections with industry professionals.
-
-<h3> 4. Potential Gaps in Knowledge:</h3>
-
-<h3> 5. Inconsistent Learning Resources:</h3> Depending on the chosen online tutorials, 
-there may be variations in the quality and coverage of content, leading to potential gaps in 
-understanding foundational computer science principles.
-
-In conclusion, while self-teaching through online tutorials offers flexibility and cost-effectiveness,
- it requires a high degree of self-discipline and motivation.
+<h2>What is the average pay scale for this kind of self taught?</h2>
+Depending on where they work, entry-level programmers usually make between $50,000 and $60,000 annually.
 
 
+<h2> Reasons to pursue this type of degree/training</h2>
+General positives
+<ul>
+  <li><strong>Flexibility:</strong> Customize learning for personal goals.</li>
+  <li><strong>Cost-Effective:</strong> Affordable, accessible online resources.</li>
+  <li><strong>Practical Skills:</strong> Emphasis on hands-on learning.</li>
+  <li><strong>Access to Resources:</strong> Abundant online tutorials and platforms.</li>
+  <li><strong>Career Transition:</strong> Direct pathway into tech industry.</li>
+</ul>
+
+
+<h2>Reasons to avoid this type of self taught training</h2>
+General negatives
+
+<ul>
+  <li><strong>Lack of Structure:</strong> Self-taught learning may have knowledge gaps due to the absence of a structured curriculum.</li>
+  <li><strong>Limited Guidance:</strong> Without formal guidance, self-taught individuals may struggle with complex topics and miss timely feedback.</li>
+  <li><strong>Credential Recognition:</strong> Some employers prioritize formal degrees, potentially limiting job opportunities for self-taught individuals.</li>
+</ul>
