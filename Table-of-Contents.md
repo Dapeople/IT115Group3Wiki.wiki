@@ -6,3 +6,10 @@
 5. Code Camp - Melkam
 6. Self-Taught - Melkam
 7. Back to the [Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)
+
+
+Group roles:
+Carl Van Norman: Team Lead
+Kelsey Fairbanks: Editor
+Livan: Researcher
+Melkam: Researcher
