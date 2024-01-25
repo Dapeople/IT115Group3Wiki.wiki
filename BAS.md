@@ -44,7 +44,4 @@ General negatives
 
 ### Navigation
 [Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
-Explore a [BACS degree]()
 
-> [!NOTE]
-> You can find how to do more of these at https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
