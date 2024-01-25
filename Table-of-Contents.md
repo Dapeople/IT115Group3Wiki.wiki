@@ -9,7 +9,11 @@
 
 
 Group roles:
+
 Carl Van Norman: Team Lead
+
 Kelsey Fairbanks: Editor
+
 Livan: Researcher
+
 Melkam: Researcher
