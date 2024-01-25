@@ -1,5 +1,5 @@
 
-<h2> Self Taught Coding </h2>
+<h1> Self Taught Coding </h1>
 Learning programming on your own, outside of a traditional classroom setting, entails self-taught learning.
  
 
