@@ -17,15 +17,16 @@ Upon completing an AAS degree, graduates are equipped with practical skills and 
 Payscale for AAS degree holders varies based on the chosen profession. Generally, individuals with an AAS degree can expect competitive salaries, often higher than those with only a high school diploma. The exact figures depend on factors such as industry, location, and experience
 
 ## Reasons to pursue this type of degree/training
-1. **Practical Focus:** AAS programs prioritize hands-on learning, ensuring graduates are ready for the demands of the workforce.
-2. **Quick Entry Into the Job Market:** The shorter duration of AAS programs allows students to enter the workforce sooner than traditional four-year degree programs.
-3. **Diverse Program Options:** AAS degrees cover a wide range of fields, providing options for those interested in various industries.
+
+* Practical Focus: AAS programs prioritize hands-on learning, ensuring graduates are ready for the demands of the workforce.
+* Quick Entry Into the Job Market: The shorter duration of AAS programs allows students to enter the workforce sooner than traditional four-year degree programs.
+* Diverse Program Options: AAS degrees cover a wide range of fields, providing options for those interested in various industries.
 
 ## Reasons to avoid this type of degree/training
-General negatives
-1. **Limited Transferability:** AAS credits may not always transfer easily to four-year institutions, limiting options for further education.
-2. **Specialized Focus:** While beneficial for specific careers, the specialized focus of AAS degrees may limit opportunities for career changes later on.
-3. **Potential for Lower Earning Ceiling:** Some professions may have a lower earning potential compared to careers requiring a bachelor's or higher degree.
+
+* Limited Transferability: AAS credits may not always transfer easily to four-year institutions, limiting options for further education.
+* Specialized Focus: While beneficial for specific careers, the specialized focus of AAS degrees may limit opportunities for career changes later on.
+* Potential for Lower Earning Ceiling: Some professions may have a lower earning potential compared to careers requiring a bachelor's or higher degree.
 
 > [!NOTE]
 > You can find how to do more of these at https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
