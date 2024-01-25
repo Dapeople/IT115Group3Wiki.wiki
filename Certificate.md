@@ -22,8 +22,9 @@ The average pay scale for individuals with a Certificate varies depending on the
 
 ## Reasons to avoid this type of degree/training
 
-* Time-Efficient: A quicker path to gaining specialized skills compared to pursuing a full degree.
-* Cost-Effective: Generally more affordable than traditional degree programs. This can be particularly appealing when considering the potential cost of a BACS or BAS.
+* Limited Scope: Certificates may provide specialized skills but may lack the broader knowledge associated with more extensive degree programs.
+* Advancement Challenges: Some industries may require higher levels of education for career advancement, potentially limiting opportunities for certificate holders.
+* Not Equivalent to Degrees: While valuable for specific skills, certificates may not be equivalent to degrees in terms of academic recognition.
 
 ## Comparison with Other Paths
 
