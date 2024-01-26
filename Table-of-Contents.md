@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Bachelor of Applied Computer Science](https://github.com/Dapeople/IT115Group3Wiki/wiki/BACS) - By Carl Van Norman
+1. [Bachelor of Arts Computer Science](https://github.com/Dapeople/IT115Group3Wiki/wiki/BACS) - By Carl Van Norman
 2. [Bachelor of Applied Science](https://github.com/Dapeople/IT115Group3Wiki/wiki/BAS) - By Kelsey Fairbanks
 3. [Associate of Applied Science](https://github.com/Dapeople/IT115Group3Wiki/wiki/AAS) - By Livan Hagi Osman
 4. [Certificate](https://github.com/Dapeople/IT115Group3Wiki/wiki/Certificate) - by Livan Hagi Osman
