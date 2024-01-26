@@ -1,9 +1,6 @@
-     
-
-<h1>Code Camp Training </h1>
+<h1>Code Camp Training</h>
 
 At a code camp, which is an intense and focused training program that usually involves hands-on projects, coding skills are taught in a shorter length of time.
-
 
 <h2>What Exactly is A Coding Camp?</h2>
 
@@ -42,6 +39,6 @@ General negatives
 </ul>
 
 
-### Navigation
+<h2> Navigation </h>
 [Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
 [Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)             
