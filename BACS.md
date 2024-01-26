@@ -19,7 +19,6 @@ Graduates with this degree can generally expect to earn a starting salary $60,00
 
 - - -
 ## Reasons to pursue this type of degree/training
-General positives
 - Close enough to a programming degree that sometimes transitions to that job market can be made, especially with experience
 - Strong focus on theory of writing and implementing efficient code
 - Strong focus on creating and programming physical devices
@@ -27,9 +26,11 @@ General positives
 
 - - -
 ## Reasons to avoid this type of degree/training
-General negatives
-- Not a strictly programming focused degree
-- Skills acquired on typical careers that someone with this degree may be less transferable 
+1. Not a strictly programming focused degree
+    - This degree is unsuited for students who want a strictly programming focused degree
+2. Skills acquired on typical careers that someone with this degree may be less transferable
+    - Industry jobs may be highly specialized and niche, and skills acquired might not be easily transferable to another job
+    - Alternatively, because of the highly specialized nature, skills in a specific highly specialized industry can result in highly secure, long lasting employment.
 - - -
 ## Navigation
 [Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
