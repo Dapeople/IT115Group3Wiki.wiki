@@ -42,4 +42,6 @@ General negatives
 </ul>
 
 
-             
+### Navigation
+[Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
+[Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)             
