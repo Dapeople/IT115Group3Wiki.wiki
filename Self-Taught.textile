@@ -2,7 +2,7 @@
 <h1> Self Taught Coding </h1>
 Learning programming on your own, outside of a traditional classroom setting, entails self-taught learning.
  
-
+---
 <h2>What exactly is a self taught?</h2>
 
 
@@ -19,11 +19,11 @@ What careers are you able to pursue after getting this kind of self taught?
   <li>IT Support Specialist</li>
   <li>Quality Assurance (QA) Tester</li>
 </ul>
-
+---
 <h2>What is the average pay scale for this kind of self taught?</h2>
 Depending on where they work, entry-level programmers usually make between $50,000 and $60,000 annually.
 
-
+---
 <h2> Reasons to pursue this type of degree/training</h2>
 General positives
 
@@ -33,7 +33,7 @@ General positives
  * <strong>Access to Resources:</strong> Abundant online tutorials and platforms.
  * <strong>Career Transition:</strong> Direct pathway into tech industry.
 
-
+---
 <h2>Reasons to avoid this type of self taught training</h2>
 General negatives
 
@@ -42,7 +42,7 @@ General negatives
  * <strong>Limited Guidance:</strong> Without formal guidance, self-taught individuals may struggle with complex topics and miss timely feedback.  
  * <strong>Credential Recognition:</strong> Some employers prioritize formal degrees, potentially limiting job opportunities for self-taught individuals.
 
-
+---
 <h2> Navigation</h2>
 [Table of Contents] (https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)
 [Home Page] (https://github.com/Dapeople/IT115Group3Wiki/wiki)
