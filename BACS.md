@@ -30,3 +30,7 @@ General positives
 General negatives
 - Not a strictly programming focused degree
 - Skills acquired on typical careers that someone with this degree may be less transferable 
+
+### Navigation
+[Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
+[Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)
