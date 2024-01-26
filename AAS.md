@@ -28,5 +28,6 @@ Payscale for AAS degree holders varies based on the chosen profession. Generally
 * Specialized Focus: While beneficial for specific careers, the specialized focus of AAS degrees may limit opportunities for career changes later on.
 * Potential for Lower Earning Ceiling: Some professions may have a lower earning potential compared to careers requiring a bachelor's or higher degree.
 
-> [!NOTE]
-> You can find how to do more of these at https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+### Navigation
+[Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
+[Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)
