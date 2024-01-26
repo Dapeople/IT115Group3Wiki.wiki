@@ -26,25 +26,23 @@ Depending on where they work, entry-level programmers usually make between $50,0
 
 <h2> Reasons to pursue this type of degree/training</h2>
 General positives
-<ul>
-  <li><strong>Flexibility:</strong> Customize learning for personal goals.</li>
-  <li><strong>Cost-Effective:</strong> Affordable, accessible online resources.</li>
-  <li><strong>Practical Skills:</strong> Emphasis on hands-on learning.</li>
-  <li><strong>Access to Resources:</strong> Abundant online tutorials and platforms.</li>
-  <li><strong>Career Transition:</strong> Direct pathway into tech industry.</li>
-</ul>
+
+ * <strong>Flexibility:</strong> Customize learning for personal goals.
+ * <strong>Cost-Effective:</strong> Affordable, accessible online resources.
+ * <strong>Practical Skills:</strong> Emphasis on hands-on learning.
+ * <strong>Access to Resources:</strong> Abundant online tutorials and platforms.
+ * <strong>Career Transition:</strong> Direct pathway into tech industry.
 
 
 <h2>Reasons to avoid this type of self taught training</h2>
 General negatives
 
-<ul>
-  <li><strong>Lack of Structure:</strong> Self-taught learning may have knowledge gaps due to the absence of a structured curriculum.</li>
-  <li><strong>Limited Guidance:</strong> Without formal guidance, self-taught individuals may struggle with complex topics and miss timely feedback.</li>
-  <li><strong>Credential Recognition:</strong> Some employers prioritize formal degrees, potentially limiting job opportunities for self-taught individuals.</li>
-</ul>
+
+ * <strong>Lack of Structure:</strong> Self-taught learning may have knowledge gaps due to the absence of a structured curriculum.
+ * <strong>Limited Guidance:</strong> Without formal guidance, self-taught individuals may struggle with complex topics and miss timely feedback. * 
+ * <strong>Credential Recognition:</strong> Some employers prioritize formal degrees, potentially limiting job opportunities for self-taught individuals.
 
 
 <h3> Navigation</h3>
-[Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
-[Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)
+[Table of Contents] (https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)
+[Home Page] (https://github.com/Dapeople/IT115Group3Wiki/wiki)
