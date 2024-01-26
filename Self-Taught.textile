@@ -43,3 +43,7 @@ General negatives
   <li><strong>Limited Guidance:</strong> Without formal guidance, self-taught individuals may struggle with complex topics and miss timely feedback.</li>
   <li><strong>Credential Recognition:</strong> Some employers prioritize formal degrees, potentially limiting job opportunities for self-taught individuals.</li>
 </ul>
+
+### Navigation
+[Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
+[Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)
