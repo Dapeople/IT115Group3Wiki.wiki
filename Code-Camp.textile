@@ -2,10 +2,12 @@
 
 At a code camp, which is an intense and focused training program that usually involves hands-on projects, coding skills are taught in a shorter length of time.
 
+---
 <h2>What Exactly is A Coding Camp?</h2>
 
 A code camp, short for coding camp, typically refers to a coding camp or programming camp. These are intensive, short-term training programs designed to teach individuals how to code and develop software. Code camps are often structured to provide hands-on experience and practical skills, aiming to prepare participants for entry-level positions in the tech industry. Participants in code camps may learn various programming languages, web development frameworks, and other relevant technologies. The format can vary, but many code camps include coding projects, challenges, and mentorship to help learners gain practical coding experience in a relatively short period.
 
+---
 <h2>What careers are you able to pursue after getting this kind of  coding camp?</h2>
 
  <ul>
@@ -18,10 +20,14 @@ A code camp, short for coding camp, typically refers to a coding camp or program
   <li>DevOps Engineer</li>
   <li>Quality Assurance (QA) Engineer</li>
 </ul>
+
+---
    <h2>What is the average(Mean/median?) pay scale for this kind of coding camp training?</h2>
 
 The typical annual compensation for those who complete coding camps and land entry-level jobs in the tech sector in the US is between $60,000 and $80,000.However, vary depends on experience.
- 
+
+--- 
+
 <h2>Reasons to pursue this type of coding training</h2>
   General Positives 
 <ul>
@@ -30,6 +36,9 @@ The typical annual compensation for those who complete coding camps and land ent
   <li><strong>Industry Connections:</strong> Strong ties with tech firms, aiding networking and job placement.</li>
   <li><strong>Cost and Time Efficiency:</strong> cost-effective option for tech career readiness.</li>
 </ul>
+
+---
+
 <h2>Reasons to avoid this type of  code camp training</h2>
 General negatives 
 <ul>
@@ -38,7 +47,7 @@ General negatives
   <li><strong>Formal Credentials:</strong> Some employers value degrees; coding camps may not align with these expectations.</li>
 </ul>
 
-
-<h2> Navigation </h>
+---
+<h2> Navigation</h>
 [Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
 [Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)             
