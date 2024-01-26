@@ -1,5 +1,5 @@
 # B.A.S. Bachelor of Applied Science
-This page dives into the Bachelor of Applied Science degree.
+This page dives into the Bachelor of Applied Science undergraduate degree.
 
 - - -
 ## What exactly is a B.A.S. degree?
@@ -24,9 +24,9 @@ A student pursuing a BAS degree will take the majority of their classes in the a
 - Software Engineering
 - - -
 ## What is the average(Mean/median?) payscale for a BAS degree?
-The national average hourly rate for a Bachelor of Applied Science is $36/hr or $74,880 annually.  
+The national average hourly rate for a student with a Bachelor of Applied Science degree is $36/hr or $74,880 annually.  
  
-While payscale will range depending on field of study and geographical location, in general a student holding a BAS degree will make a higher annual salary than one holding a AAS degree, though less than a traditional B.S. or [B.A.C.S.](https://github.com/Dapeople/IT115Group3Wiki/wiki/BACS) degree. 
+While payscale will range depending on field of study and geographical location, in general a student holding a B.A.S. degree will make a higher annual salary than one holding an A.A.S. degree, though less than a traditional B.S. or [B.A.C.S.](https://github.com/Dapeople/IT115Group3Wiki/wiki/BACS) degree. 
 
 - - -
 ## Reasons to pursue this type of degree/training
