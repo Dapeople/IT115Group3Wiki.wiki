@@ -33,6 +33,6 @@ The average pay scale for individuals with a Certificate varies depending on the
 * [Code-Camp](https://github.com/Dapeople/IT115Group3Wiki/wiki/Code-Camp) and [Self-Taught](https://github.com/Dapeople/IT115Group3Wiki/wiki/Self-Taught): Informal education paths that may lack the formal recognition of a certificate or degree program but offer flexibility and practical skills.
 * [AAS](https://github.com/Dapeople/IT115Group3Wiki/wiki/AAS) (Associate of Applied Science): A two-year degree that provides a foundational education, potentially offering a middle ground between a certificate and a full bachelor's degree.
 
-
-> [!NOTE]
-> You can find how to do more of these at https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+### Navigation
+[Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
+[Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)
