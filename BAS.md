@@ -25,7 +25,7 @@ A student pursuing a BAS degree will take the majority of their classes in the a
 ## What is the average(Mean/median?) payscale for a BAS degree?
 The national average hourly rate for a Bachelor of Applied Science is $36/hr or $74,880 annually.  
  
-While payscale will range depending on field of study and geographical location, in general a student holding a BAS degree will make a higher annual salary than one holding a AAS degree, though less than a BS degree. 
+While payscale will range depending on field of study and geographical location, in general a student holding a BAS degree will make a higher annual salary than one holding a AAS degree, though less than a traditional B.S. or B.A.C.S. degree. 
 
 
 ## Reasons to pursue this type of degree/training
@@ -45,4 +45,4 @@ General negatives
 
 ### Navigation
 [Table of Contents](https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)  
-
+[Home Page](https://github.com/Dapeople/IT115Group3Wiki/wiki)
