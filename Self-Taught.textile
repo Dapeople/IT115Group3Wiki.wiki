@@ -43,6 +43,6 @@ General negatives
  * <strong>Credential Recognition:</strong> Some employers prioritize formal degrees, potentially limiting job opportunities for self-taught individuals.
 
 
-<h3> Navigation</h3>
+<h2> Navigation</h2>
 [Table of Contents] (https://github.com/Dapeople/IT115Group3Wiki/wiki/Table-of-Contents)
 [Home Page] (https://github.com/Dapeople/IT115Group3Wiki/wiki)
