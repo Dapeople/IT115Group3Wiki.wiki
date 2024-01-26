@@ -7,7 +7,7 @@ Computer programming has been an increasingly popular career path for individual
 - - -
 ## About Us
 
-### Group roles:
+ ### Group roles:
 
  * Carl Van Norman: Team Lead
  * Kelsey Fairbanks: Editor
