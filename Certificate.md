@@ -12,19 +12,18 @@ People having completed a Certificate can pursue various entry-level positions a
 The average pay scale for individuals with a Certificate varies depending on the field of study and specific job roles. Graduates can expect competitive compensation within their chosen industry. It's advisable to research the specific pay scale in the targeted industry.
 
 ## Reasons to pursue this type of degree/training
-* Specialized Knowledge: The certificate offers in-depth knowledge in a particular subject area.
-* Career Enhancement: It can boost employability and contribute to career advancement.
-* Flexible Learning: Ideal for individuals seeking focused learning without committing to a full degree. This contrasts with the comprehensive education provided by a BACS or BAS.
-
-* Time-Efficient: A quicker path to gaining specialized skills compared to pursuing a full degree.
-* Cost-Effective: Generally more affordable than traditional degree programs. This can be particularly appealing when considering the potential cost of a BACS or BAS.
+* <b>Specialized Knowledge</b>: The certificate offers in-depth knowledge in a particular subject area.
+* <b>Career Enhancement</b>: It can boost employability and contribute to career advancement.
+* <b>Flexible Learning</b>: Ideal for individuals seeking focused learning without committing to a full degree. This contrasts with the comprehensive education provided by a BACS or BAS.
+* <b>Time-Efficient</b>: A quicker path to gaining specialized skills compared to pursuing a full degree.
+* <b>Cost-Effective</b>: Generally more affordable than traditional degree programs. This can be particularly appealing when considering the potential cost of a BACS or BAS.
 
 
 ## Reasons to avoid this type of degree/training
 
-* Limited Scope: Certificates may provide specialized skills but may lack the broader knowledge associated with more extensive degree programs.
-* Advancement Challenges: Some industries may require higher levels of education for career advancement, potentially limiting opportunities for certificate holders.
-* Not Equivalent to Degrees: While valuable for specific skills, certificates may not be equivalent to degrees in terms of academic recognition.
+* <b>Limited Scope</b>: Certificates may provide specialized skills but may lack the broader knowledge associated with more extensive degree programs.
+* <b>Advancement Challenges</b>: Some industries may require higher levels of education for career advancement, potentially limiting opportunities for certificate holders.
+* <b>Not Equivalent to Degrees</b>: While valuable for specific skills, certificates may not be equivalent to degrees in terms of academic recognition.
 
 ## Comparison with Other Paths
 
