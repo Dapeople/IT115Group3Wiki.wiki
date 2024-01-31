@@ -3,7 +3,7 @@
 Learning programming on your own, outside of a traditional classroom setting, entails self-taught learning.
  
 ---
-<h2>What exactly is a self taught?</h2>
+<h2>What exactly is self taught?</h2>
 
 
 Self-taught coding involves independently learning programming languages and related skills without formal classroom instruction. Individuals on this learning path utilize online resources, such as tutorials, documentation, and coding platforms, to acquire knowledge and proficiency in coding. This approach is characterized by a personalized learning journey where individuals choose specific programming languages and technologies based on their interests and career goals. Self-taught programmers often engage in practical projects and coding challenges, building a portfolio that showcases their skills to potential employers. The self-directed nature of this learning style allows for flexibility and autonomy, enabling individuals to progress at their own pace and tailor their learning experience to their specific needs.
