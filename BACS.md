@@ -1,8 +1,8 @@
-# BACS Degree
-A BACS is a bachelors level degree in arts and computer sciences. A BACS typically takes 4 years to acquire.
+# Bachelors of Arts and Computer sciences
+A BACS is a bachelors level degree in arts and computer sciences. A BACS typically takes 4 years to acquire. It is similar to a [BAS](https://github.com/Dapeople/IT115Group3Wiki/wiki/BAS) degree, and can be a continuation of an [AAS](https://github.com/Dapeople/IT115Group3Wiki/wiki/AAS) degree.
 - - -
 ## What exactly is a BACS degree?
-A BACS is a degree that requires a student to take a mix of both arts and computer sciences electives. A BACS is intended to give the student a well rounded education with a focus on computer sciences. While what specific classes are required can vary from college to college, in general, the computer sciences portion of the degree is predominantly focused on computer and software design. While computer science is closely related to programming, it isn't the same thing. Computer science is more focused on the concepts that computers, electronics and the code that runs on them is based on.
+A BACS is a 4 year degree that requires a student to take a mix of both arts and computer sciences electives. A BACS is intended to give the student a well rounded education with a focus on computer sciences. While what specific classes are required can vary from college to college, in general, the computer sciences portion of the degree is predominantly focused on computer and software design. While computer science is closely related to programming, it isn't the same thing. Computer science is more focused on the concepts that computers, electronics and the code that runs on them is based on.
 
 
 - - -
